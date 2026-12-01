@@ -123,4 +123,4 @@ flowchart TD
 
 ---
 
-*Author: Mohamed Kotob · [LinkedIn](https://www.linkedin.com/in/mohamed-kotb-a13607444) · [GitHub](https://github.com/mohamedkotb-dev)*
+*Author: Mohamed Kotb · [LinkedIn](https://www.linkedin.com/in/mohamed-kotb-a13607444) · [GitHub](https://github.com/mohamedkotb-dev)*
